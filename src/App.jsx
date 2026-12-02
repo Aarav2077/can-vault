@@ -235,7 +235,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen bg-zinc-950 text-zinc-100">
+    <div className="min-h-screen bg-zinc-950 text-zinc-100 flex flex-col">
       {/* Header */}
       <header className="border-b border-zinc-800 bg-zinc-900/70 backdrop-blur sticky top-0 z-10">
         <div className="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
@@ -254,7 +254,7 @@ export default function App() {
 
       {/* Admin / Add Can Panel */}
       {showAdmin && (
-        <div className="max-w-6xl mx-auto px-4 pt-6">
+        <div className="max-w-6xl w-full mx-auto px-4 pt-6">
           <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5">
             {!session ? (
               <form onSubmit={handleLogin} className="max-w-sm space-y-3">
@@ -349,7 +349,7 @@ export default function App() {
       )}
 
       {/* Controls: Search, Filter, Sort */}
-      <main className="max-w-6xl mx-auto px-4 py-6 space-y-6">
+      <main className="max-w-6xl w-full mx-auto px-4 py-6 space-y-6 flex-1">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
           <input
             type="text"
@@ -433,6 +433,26 @@ export default function App() {
           </div>
         )}
       </main>
+
+      {/* Footer */}
+      <footer className="border-t border-zinc-800/80 bg-zinc-900/40 mt-12">
+        <div className="max-w-6xl mx-auto px-4 py-6 text-center text-xs sm:text-sm text-zinc-400 space-y-1">
+          <p>
+            This application was made by{' '}
+            <span className="font-medium text-zinc-200">Aarav Shrivastava</span>.
+          </p>
+          <p>
+            For any query, contact{' '}
+            <a
+              href="mailto:aaravshrivastava29@gmail.com"
+              className="text-emerald-400 hover:text-emerald-300 underline underline-offset-2"
+            >
+              aaravshrivastava29@gmail.com
+            </a>
+            .
+          </p>
+        </div>
+      </footer>
 
       {/* Detail / Edit / Delete Modal */}
       {selectedCan && (
