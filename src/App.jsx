@@ -240,7 +240,7 @@ export default function App() {
       <header className="border-b border-zinc-800 bg-zinc-900/70 backdrop-blur sticky top-0 z-10">
         <div className="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-4">
           <div>
-            <h1 className="text-2xl font-bold tracking-tight">Can Vault</h1>
+            <h1 className="text-2xl font-bold tracking-tight">Aarav's Can Vault</h1>
             <p className="text-xs text-zinc-400">{cans.length} cans in collection</p>
           </div>
           <button
